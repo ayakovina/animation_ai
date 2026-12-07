@@ -1,0 +1,108 @@
+html, body { overflow: hidden; }
+
+.preview-widgets {
+  --contact-widget-size: 56px;
+  --dsk-sphere-bg: #dfe8e6;
+}
+
+.preview-widgets .preview-sphere {
+  right: var(--contact-widget-right);
+  bottom: calc(var(--contact-widget-bottom) + var(--contact-widget-size) + 8px);
+  background: transparent;
+}
+
+.preview-widgets .preview-call { bottom: var(--contact-widget-bottom); }
+.preview-call::before { animation: none; }
+
+.dsk-web-pill {
+  position: absolute;
+  inset: 0 0 0 auto;
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 0 9px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--dsk-sphere-bg);
+}
+
+.dsk-web-intro .dsk-web-pill {
+  flex-direction: row-reverse;
+  padding-inline: 0;
+  background: transparent;
+}
+
+.dsk-web-intro .dsk-web-pill[data-expanded="true"] {
+  background: rgb(223 232 230 / 90%);
+  backdrop-filter: blur(12px);
+}
+
+.dsk-web-orb {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+}
+
+.dsk-web-copy {
+  display: grid;
+  flex: none;
+  gap: 2px;
+  opacity: 0;
+  white-space: nowrap;
+  font: 450 14px/18px TTForsVariable, system-ui, sans-serif;
+  color: var(--c-text-primary);
+}
+
+.dsk-web-title {
+  color: var(--c-bg-accent-primary-hover);
+  font-size: 12px;
+  line-height: 15px;
+}
+
+.dsk-web-bare .dsk-web-pill {
+  padding: 0;
+  background: transparent;
+}
+
+.dsk-web-orb > div { transform: none !important; }
+.dsk-web-orb .siri-orb { scale: 1 !important; }
+
+.dsk-web-orb > div > div:not(.siri-orb),
+.dsk-web-orb .siri-orb > .siri-orb-rim { display: none; }
+
+.dsk-web-orb .siri-orb {
+  background-color: rgb(223 232 230 / 90%);
+  backdrop-filter: blur(12px);
+}
+.dsk-web-orb .siri-orb::before { box-shadow: none; }
+
+.dsk-web-pill[data-expanded="true"] .siri-orb {
+  background-color: transparent;
+  backdrop-filter: none;
+}
+
+.dsk-web-pill[data-expanded="true"] {
+  width: calc(var(--dsk-copy-width, 222px) + 80px);
+  padding-left: 16px;
+}
+
+.dsk-web-pill[data-expanded="true"] .dsk-web-orb {
+  scale: calc(48 / 56);
+}
+
+.dsk-web-intro .dsk-web-orb > div {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.dsk-web-pill[data-expanded="true"] .dsk-web-copy {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dsk-web-pill { transition: width 620ms cubic-bezier(.22, 1, .36, 1), background-color 320ms ease; }
+  .dsk-web-orb { transition: scale 620ms cubic-bezier(.22, 1, .36, 1); }
+  .dsk-web-copy { transition: opacity 240ms ease-out 200ms; }
+}

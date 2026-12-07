@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ФСК — веб-макеты</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="preview-tabs.css?v=13">
+  <style>
+    #web[hidden], #mobile[hidden] { display: none; }
+    #mobile iframe { display: block; width: 100%; height: 812px; border: 0; }
+  </style>
+</head>
+<body class="web-preview">
+  <nav class="preview-tabs" aria-label="Режим просмотра">
+    <a href="#web" aria-current="page">Веб-версия</a>
+    <a href="#mobile">Мобильная</a>
+  </nav>
+  <main id="web" aria-label="Веб-макеты">
+    <div class="web-mockup">
+      <iframe src="version-2.html?preview=web&amp;layout=bare" title="Главная ФСК со сферой над телефоном" scrolling="no" tabindex="-1" inert></iframe>
+    </div>
+    <div class="web-mockup" id="orb-intro">
+      <iframe src="web-fsk-orb-intro.html?v=21" title="Главная ФСК с раскрывающейся сферой Siri Orb" loading="lazy" scrolling="no" tabindex="-1" inert></iframe>
+    </div>
+    <div class="web-mockup" id="dsk-web">
+      <iframe src="version-6/web-comparison.html?v=17" title="ДСК со сферой Siri Orb и телефоном" loading="lazy" scrolling="no" tabindex="-1" inert></iframe>
+    </div>
+    <div class="web-mockup">
+      <iframe src="version-6/web-comparison.html?intro=1&amp;v=21" title="ДСК с раскрывающейся сферой Siri Orb" loading="lazy" scrolling="no" tabindex="-1" inert></iframe>
+    </div>
+  </main>
+  <section id="mobile" hidden aria-label="Мобильные макеты">
+    <iframe title="Мобильные макеты ФСК и ДСК" scrolling="no" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;ru&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+  &lt;title&gt;ФСК — мобильная версия&lt;/title&gt;
+  &lt;link rel=&quot;icon&quot; href=&quot;favicon.ico&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;mobile-fsk.css?v=34&quot;&gt;
+  &lt;script src=&quot;spheres.js?v=24&quot; defer&gt;&lt;/script&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;preview-tabs.css?v=13&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;svg class=&quot;mobile-sprite&quot; width=&quot;0&quot; height=&quot;0&quot; aria-hidden=&quot;true&quot;&gt;&lt;defs&gt;&lt;symbol id=&quot;preview-sprite-i-heart&quot; viewBox=&quot;0 0 32 32&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;path clip-rule=&quot;evenodd&quot; d=&quot;M7.46 9.015a4.997 4.997 0 013.524-1.453c1.322 0 2.59.523 3.524 1.453l1.46 1.452 1.461-1.452A4.986 4.986 0 0120.972 7.5a5.006 5.006 0 013.568 1.453A4.96 4.96 0 0126 12.504a4.942 4.942 0 01-1.522 3.526l-8.51 8.47-8.508-8.47A4.95 4.95 0 016 12.522a4.95 4.95 0 011.46-3.507z&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;preview-sprite-i-user&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 32 32&quot; fill=&quot;none&quot;&gt;&lt;path d=&quot;M6 24c1.502-2.506 4.794-4.22 9.93-4.22 5.137 0 8.429 1.714 9.931 4.22m-5.85-12.92a4.08 4.08 0 11-8.16 0 4.08 4.08 0 018.16 0z&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;/defs&gt;&lt;/svg&gt;
+  &lt;div class=&quot;mobile-comparison-stack&quot;&gt;
+    &lt;div class=&quot;mobile-comparison&quot; id=&quot;dsk-mobile&quot;&gt;
+    &lt;main class=&quot;mobile-screen&quot;&gt;
+    &lt;header class=&quot;mobile-header&quot;&gt;
+      &lt;img src=&quot;site-assets/img/logo.8fe7796.svg&quot; width=&quot;70&quot; height=&quot;32&quot; alt=&quot;ФСК&quot;&gt;
+      &lt;div class=&quot;mobile-header-actions&quot;&gt;
+        &lt;span role=&quot;img&quot; aria-label=&quot;Избранное&quot;&gt;&lt;svg width=&quot;32&quot; height=&quot;32&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;#preview-sprite-i-heart&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;
+        &lt;span role=&quot;img&quot; aria-label=&quot;Профиль&quot;&gt;&lt;svg width=&quot;32&quot; height=&quot;32&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;#preview-sprite-i-user&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+    &lt;div class=&quot;mobile-content&quot;&gt;
+    &lt;section class=&quot;mobile-hero&quot; aria-labelledby=&quot;mobile-hero-title&quot;&gt;
+      &lt;video src=&quot;assets/hero-mobile.mp4&quot; muted autoplay loop playsinline aria-hidden=&quot;true&quot;&gt;&lt;/video&gt;
+      &lt;div class=&quot;mobile-hero-copy&quot;&gt;
+        &lt;h1 id=&quot;mobile-hero-title&quot;&gt;Квартиры премиум‑класса от 460 тыс. ₽/м²&lt;/h1&gt;
+        &lt;span class=&quot;mobile-cta&quot;&gt;Выбрать квартиру&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+    &lt;section class=&quot;mobile-offers&quot; aria-labelledby=&quot;mobile-offers-title&quot;&gt;
+        &lt;h2 id=&quot;mobile-offers-title&quot;&gt;Предложения месяца&lt;/h2&gt;
+        &lt;div class=&quot;mobile-offer-cards&quot;&gt;
+          &lt;img src=&quot;assets/cb8ce9dc50c3f3f4c3305753e156a83f.png&quot; width=&quot;244&quot; height=&quot;154&quot; alt=&quot;Распродажа квартир&quot;&gt;
+          &lt;img src=&quot;assets/66c4d5544f72610dff79676903b87902.png&quot; width=&quot;244&quot; height=&quot;154&quot; alt=&quot;Выгода для многодетных семей&quot;&gt;
+          &lt;img src=&quot;assets/ef7a84fa6d46552ffe2fa5c96d856879.png&quot; width=&quot;244&quot; height=&quot;154&quot; alt=&quot;Ставка 12,49%&quot;&gt;
+          &lt;img src=&quot;assets/2918d6f9a44caabf89df45627129bb85.png&quot; width=&quot;244&quot; height=&quot;154&quot; alt=&quot;Акция ФСК&quot;&gt;
+          &lt;img src=&quot;assets/ac6835920253fffeb2cd240db2fc317a.png&quot; width=&quot;244&quot; height=&quot;154&quot; alt=&quot;Специальное предложение ФСК&quot;&gt;
+        &lt;/div&gt;
+        &lt;span class=&quot;mobile-all-offers&quot;&gt;Смотреть все акции&lt;/span&gt;
+      &lt;/section&gt;
+    &lt;/div&gt;
+    &lt;aside class=&quot;mobile-widgets&quot; aria-label=&quot;Виджеты&quot;&gt;
+      &lt;div class=&quot;mobile-widget mobile-widget-orb&quot; role=&quot;img&quot; aria-label=&quot;Сфера AI&quot;&gt;
+
+        &lt;div data-siri-orb-size=&quot;56px&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;img class=&quot;mobile-widget&quot; src=&quot;assets/paper-call.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;Телефон&quot;&gt;
+    &lt;/aside&gt;
+    &lt;nav class=&quot;mobile-nav&quot; aria-label=&quot;Мобильное меню&quot;&gt;
+      &lt;span&gt;&lt;svg width=&quot;32&quot; height=&quot;32&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 32 32&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;defs&gt;&lt;clipPath id=&quot;flats-key-gray_svg__a&quot;&gt;&lt;path fill=&quot;#fff&quot; d=&quot;M0 0h32v32H0z&quot;/&gt;&lt;/clipPath&gt;&lt;radialGradient id=&quot;flats-key-gray_svg__b&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientTransform=&quot;matrix(-8.30352 25.1976 -206.56 191.168 17.227 6.473)&quot; gradientUnits=&quot;userSpaceOnUse&quot;&gt;&lt;stop stop-color=&quot;#7B7B7B&quot;/&gt;&lt;stop offset=&quot;.809&quot; stop-color=&quot;#A1A1A1&quot;/&gt;&lt;/radialGradient&gt;&lt;/defs&gt;&lt;g clip-path=&quot;url(#flats-key-gray_svg__a)&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M16.791 18.17c.426-.425.638-.637.835-.747a1.22 1.22 0 01.564-.19c.223-.031.697.034 1.645.164a6 6 0 005.069-1.707c2.343-2.343 2.351-6.134.019-8.466-2.333-2.333-6.123-2.325-8.466.019a5.997 5.997 0 00-.896 7.353l-2.163.48c-.468.103-.703.155-.88.28a1.07 1.07 0 00-.36.434c-.09.198-.098.438-.114.918l-.083 2.539-2.236.072c-.578.02-.868.029-1.09.146a1.082 1.082 0 00-.454.462c-.114.223-.12.512-.13 1.09l-.049 2.788c-.017 1.004-.026 1.506.167 1.737a.81.81 0 00.682.29c.301-.022.656-.377 1.366-1.087l6.574-6.574zm6.711-6.71a1.996 1.996 0 01-2.822.006 1.996 1.996 0 01.006-2.822 1.995 1.995 0 012.823-.006 1.995 1.995 0 01-.007 2.822z&quot; fill=&quot;url(#flats-key-gray_svg__b)&quot;/&gt;&lt;/g&gt;&lt;/svg&gt;Квартиры&lt;/span&gt;
+      &lt;span&gt;&lt;svg width=&quot;32&quot; height=&quot;32&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 32 32&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;defs&gt;&lt;radialGradient id=&quot;projects-gray_svg__a&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(21.3333 18.2223 -115.03729 134.67708 5 9.777)&quot;&gt;&lt;stop stop-color=&quot;#7B7B7B&quot;/&gt;&lt;stop offset=&quot;.809&quot; stop-color=&quot;#A1A1A1&quot;/&gt;&lt;/radialGradient&gt;&lt;radialGradient id=&quot;projects-gray_svg__b&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(21.3333 18.2223 -115.03729 134.67708 5 9.777)&quot;&gt;&lt;stop stop-color=&quot;#7B7B7B&quot;/&gt;&lt;stop offset=&quot;.809&quot; stop-color=&quot;#A1A1A1&quot;/&gt;&lt;/radialGradient&gt;&lt;/defs&gt;&lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M19.569 6.716c.525-.263.787-.394 1.062-.446a2 2 0 01.738 0c.275.052.537.183 1.062.446l2.133 1.066c.642.321.964.482 1.198.721a2 2 0 01.462.748c.11.317.11.675.11 1.393v9.61a.666.666 0 11-1.334 0V9.335l-2.231 1.115c-.642.32-.963.481-1.198.72a2.001 2.001 0 00-.462.748c-.109.317-.109.676-.109 1.394v10.022l-3.902 1.952c-.525.262-.787.393-1.063.445a1.997 1.997 0 01-.737 0c-.275-.052-.538-.183-1.062-.445l-3.903-1.952 5.334-2.666V10.644c0-.718 0-1.076.109-1.393a2 2 0 01.462-.748c.234-.24.556-.4 1.198-.72l2.133-1.067z&quot; fill=&quot;url(#projects-gray_svg__a)&quot;/&gt;&lt;path d=&quot;M15.667 13.333l-3.903-1.95c-.524-.263-.787-.394-1.062-.446a2.001 2.001 0 00-.738 0c-.275.052-.537.183-1.062.445L6.77 12.45c-.642.32-.963.482-1.198.721a2 2 0 00-.462.747c-.11.316-.11.675-.11 1.393v3.378c0 .718 0 1.077.11 1.394a2 2 0 00.461.747c.235.24.556.4 1.198.721l3.564 1.782v-5.355c0-.718 0-1.077.11-1.394a1.98 1.98 0 01.462-.747c.234-.24.555-.4 1.197-.721l3.565-1.783z&quot; fill=&quot;url(#projects-gray_svg__b)&quot;/&gt;&lt;/svg&gt;Проекты&lt;/span&gt;
+      &lt;span aria-current=&quot;page&quot;&gt;&lt;svg width=&quot;32&quot; height=&quot;32&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 32 32&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;defs&gt;&lt;radialGradient id=&quot;main_svg__a&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(23.11696 -17.97987 124.58149 160.1761 4.83 25.198)&quot;&gt;&lt;stop stop-color=&quot;#AC400F&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#DD7921&quot;/&gt;&lt;/radialGradient&gt;&lt;/defs&gt;&lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M17.825 6.4a3 3 0 00-3.65 0l-7 5.366A3 3 0 006 14.146V21a3 3 0 003 3h14a3 3 0 003-3v-6.853a3 3 0 00-1.175-2.38l-7-5.368zM21 22a2 2 0 002-2v-3.352a2 2 0 00-.738-1.551l-5-4.07a2 2 0 00-2.524 0l-5 4.07A2 2 0 009 16.648V20a2 2 0 002 2h10z&quot; fill=&quot;url(#main_svg__a)&quot;/&gt;&lt;/svg&gt;Главная&lt;/span&gt;
+      &lt;span&gt;&lt;svg width=&quot;32&quot; height=&quot;32&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 33 32&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;defs&gt;&lt;radialGradient id=&quot;promo-new-gray_svg__a&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;rotate(46.183 -6.62 14.603) scale(23.1093 147.58)&quot;&gt;&lt;stop stop-color=&quot;#7B7B7B&quot;/&gt;&lt;stop offset=&quot;.809&quot; stop-color=&quot;#A1A1A1&quot;/&gt;&lt;/radialGradient&gt;&lt;/defs&gt;&lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M15.351 6.408a1.406 1.406 0 012.298 0l3.944 5.587c.027.04.055.079.081.119h.594c.461 0 .692 0 .927.092.18.07.409.235.534.383.162.193.22.365.336.71.974 2.884.3 6.172-1.908 8.425a7.89 7.89 0 01-11.314 0c-2.209-2.253-2.882-5.54-1.908-8.425.116-.345.174-.517.336-.71.125-.149.354-.312.534-.383.235-.092.466-.092.927-.092h.594c.026-.04.053-.08.081-.119l3.944-5.587zM17.2 12.33a.893.893 0 00-1.4 0l-2.737 3.453a4.386 4.386 0 106.874 0L17.2 12.33z&quot; fill=&quot;url(#promo-new-gray_svg__a)&quot;/&gt;&lt;/svg&gt;Акции&lt;/span&gt;
+      &lt;span&gt;&lt;svg width=&quot;32&quot; height=&quot;32&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 32 32&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;defs&gt;&lt;radialGradient id=&quot;burger_svg__a&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;rotate(32.572 -16.98 18.477) scale(20.3086 117.78)&quot;&gt;&lt;stop stop-color=&quot;#7B7B7B&quot;/&gt;&lt;stop offset=&quot;.809&quot; stop-color=&quot;#A1A1A1&quot;/&gt;&lt;/radialGradient&gt;&lt;radialGradient id=&quot;burger_svg__b&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;rotate(32.572 -16.98 18.477) scale(20.3086 117.78)&quot;&gt;&lt;stop stop-color=&quot;#7B7B7B&quot;/&gt;&lt;stop offset=&quot;.809&quot; stop-color=&quot;#A1A1A1&quot;/&gt;&lt;/radialGradient&gt;&lt;radialGradient id=&quot;burger_svg__c&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;rotate(32.572 -16.98 18.477) scale(20.3086 117.78)&quot;&gt;&lt;stop stop-color=&quot;#7B7B7B&quot;/&gt;&lt;stop offset=&quot;.809&quot; stop-color=&quot;#A1A1A1&quot;/&gt;&lt;/radialGradient&gt;&lt;/defs&gt;&lt;path d=&quot;M22.289 12.448H9.378c-.212 0-.319 0-.42-.01a2 2 0 01-1.058-.439 4.296 4.296 0 01-.305-.29 1.671 1.671 0 01-.21-.229.667.667 0 010-.73c.038-.058.095-.116.21-.23.15-.15.225-.226.305-.29a2 2 0 011.057-.438c.102-.01.209-.01.421-.01h12.91c.213 0 .32 0 .422.01a2 2 0 011.057.438c.08.064.155.14.305.29.115.114.172.172.21.23a.667.667 0 010 .73 1.67 1.67 0 01-.21.23c-.15.15-.225.225-.305.29a2 2 0 01-1.057.437c-.102.01-.209.01-.421.01z&quot; fill=&quot;url(#burger_svg__a)&quot;/&gt;&lt;path d=&quot;M22 14.448h.289c.212 0 .319 0 .42.01a2 2 0 011.058.438c.08.065.155.14.305.29.115.115.172.172.21.23a.666.666 0 010 .73c-.038.058-.095.115-.21.23-.15.15-.225.225-.305.29a2 2 0 01-1.057.438c-.102.01-.209.01-.421.01H9.378c-.212 0-.319 0-.42-.01a2 2 0 01-1.058-.438c-.08-.065-.155-.14-.305-.29-.115-.115-.172-.172-.21-.23a.667.667 0 010-.73c.038-.058.095-.115.21-.23.15-.15.225-.225.305-.29a2 2 0 011.057-.438c.102-.01.209-.01.421-.01H22z&quot; fill=&quot;url(#burger_svg__b)&quot;/&gt;&lt;path d=&quot;M22.289 19.115H9.378c-.212 0-.319 0-.42.01a2 2 0 00-1.058.438c-.08.065-.155.14-.305.29a1.671 1.671 0 00-.21.23.667.667 0 000 .73c.038.058.095.115.21.23.15.15.225.225.305.29a2 2 0 001.057.438c.102.01.209.01.421.01H22.29c.212 0 .319 0 .42-.01a2 2 0 001.058-.438c.08-.065.155-.14.305-.29.115-.115.172-.172.21-.23a.667.667 0 000-.73 1.67 1.67 0 00-.21-.23 4.309 4.309 0 00-.305-.29 2 2 0 00-1.057-.438c-.102-.01-.209-.01-.421-.01z&quot; fill=&quot;url(#burger_svg__c)&quot;/&gt;&lt;/svg&gt;Меню&lt;/span&gt;
+    &lt;/nav&gt;
+  &lt;/main&gt;
+      &lt;iframe class=&quot;mobile-screen mobile-dsk-frame&quot; src=&quot;version-6/mobile-comparison.html?sphere=siri&amp;amp;v=7&quot; title=&quot;Мобильный ДСК со сферой Siri Orb&quot; loading=&quot;lazy&quot; scrolling=&quot;no&quot; inert&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+  </section>
+  <script>
+    const mobilePanel = document.getElementById('mobile');
+    const mobileFrame = mobilePanel.querySelector('iframe');
+    let mobileSizer;
+
+    function updateTab() {
+      const active = location.hash === '#mobile' ? 'mobile' : 'web';
+      document.getElementById('web').hidden = active !== 'web';
+      mobilePanel.hidden = active !== 'mobile';
+      for (const link of document.querySelectorAll('.preview-tabs a')) {
+        if (link.hash === '#' + active) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      }
+    }
+
+    mobileFrame.addEventListener('load', () => {
+      mobileSizer?.disconnect();
+      const stack = mobileFrame.contentDocument.querySelector('.mobile-comparison-stack');
+      if (!stack) return;
+      mobileSizer = new ResizeObserver(() => {
+        if (stack.offsetHeight) mobileFrame.style.height = stack.offsetHeight + 'px';
+      });
+      mobileSizer.observe(stack);
+    });
+    for (const link of document.querySelectorAll('.preview-tabs a')) {
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        history.pushState(null, '', link.hash);
+        updateTab();
+        window.scrollTo(0, 0);
+      });
+    }
+    window.addEventListener('popstate', updateTab);
+    window.addEventListener('hashchange', updateTab);
+    updateTab();
+
+    const fitMockups = new ResizeObserver(entries => {
+      for (const { target, contentRect } of entries) {
+        if (!contentRect.width) continue;
+        const frame = target.querySelector('iframe');
+        const scale = Math.min(1, contentRect.width / frame.offsetWidth);
+        frame.style.transform = `scale(${scale})`;
+        target.style.height = `${frame.offsetHeight * scale}px`;
+      }
+    });
+
+    for (const mockup of document.querySelectorAll('.web-mockup')) {
+      fitMockups.observe(mockup);
+      const frame = mockup.querySelector('iframe');
+      const enableBeamLoop = () => {
+        frame.contentDocument?.documentElement?.classList.add('web-preview-loop-beam');
+      };
+      frame.addEventListener('load', enableBeamLoop);
+      enableBeamLoop();
+    }
+  </script>
+</body>
+</html>
